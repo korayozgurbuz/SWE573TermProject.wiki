@@ -7,8 +7,8 @@ The project, which is going to be a Twitter API, is a part of the course SWE573:
 **REQUIREMENTS**
 * Number of twitter users texting specific keywords
 * Time intervals. Day time will be divided mainly into 5 time intervals.
-* * 00:01 am to 06:00 am
-* * 06.01 am to 12:00 pm,
-* * 12:01 pm to 16:00 pm,
-* * 16:01 pm to 20:00 pm,
-* * 20:01 pm to 00:00 am,
+ * 00:01 am to 06:00 am,
+ * 06.01 am to 12:00 pm,
+ * 12:01 pm to 16:00 pm,
+ * 16:01 pm to 20:00 pm,
+ * 20:01 pm to 00:00 am,
