@@ -6,6 +6,6 @@ This course is given by Dr. Suzan Üsküdarlı at Boğaziçi University Computer
 
 A term project is created and developed through the course, which at the end, is going to be a Twitter API.
 
-I have named my project IBEST, which stands for Increase Brand Engagement by Scheduling Tweets.
+I have named my project K-BOT, which stands for "Okay, Bot! Now i found you..".
 
 Please refer to wiki page for further project details.
