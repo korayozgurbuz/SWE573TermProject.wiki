@@ -26,6 +26,12 @@ Below are the requirements which specifies what the user should do.
 
 **2.1.2.2** The user shall be able to log in to and log out from the system.
 
+**2.1.2.3** The user shall be able to search for various keywords in the system.
+
+**2.1.2.4** The user shall be able to see at most 20 accounts tweeted with the entered keyword.
+
+**2.1.2.4** The user shall be able to see the bots among these accounts.
+
 ### **2.2 Non-Functional Requirements**
 
 These are the requirements which describe how a system should behave and what limits there are on its functionality. 
