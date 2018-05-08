@@ -1,4 +1,4 @@
-### **2.1 Functional Requirements***
+### **2.1 Functional Requirements**
 
 **2.1.1	System**
 
@@ -26,7 +26,7 @@ Below are the requirements which specifies what the user should do.
 
 **2.1.2.2** The user shall be able to log in to and log out from the system.
 
-### ** 2.2 Non-Functional Requirements***
+### **2.2 Non-Functional Requirements**
 
 These are the requirements which describe how a system should behave and what limits there are on its functionality. 
 
